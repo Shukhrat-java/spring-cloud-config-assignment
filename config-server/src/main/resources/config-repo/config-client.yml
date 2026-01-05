@@ -1,0 +1,4 @@
+message: "Hello from Spring Cloud Config Server!"
+app:
+  name: "Config Client Application"
+  version: "1.0.0"
